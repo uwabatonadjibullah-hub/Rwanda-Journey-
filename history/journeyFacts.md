@@ -9,10 +9,13 @@ approve or rewrite before recording.
 
 * Applied to the site's draft narration on 26 December 2026: the new lines for
   chapter 7 and for frame 2.
-* Frame 6 stays as written. The UN outreach programme on the genocide
-  (un.org/en/preventgenocide/rwanda) and the history published on kwibuka.rw
-  support its wording.
-* Still open for the owner: "Kigeli" or "Kigeri", and the optional lines below.
+* Frame 6 stays as written. UN commemoration statements use "100 days", and the
+  history published on kwibuka.rw says more than a million lives. The UN
+  outreach page (un.org/en/preventgenocide/rwanda) says "less than three
+  months". These come from search summaries: open the pages before recording.
+* Decided by the owner: the site spells the name "Kigeli". The book mostly
+  writes "Kigeri", so book notes and quotations may differ.
+* Still open for the owner: the optional lines below.
 
 ## Summary
 
@@ -20,8 +23,8 @@ approve or rewrite before recording.
 
 1. Chapter 7 can suggest the kings always lived at Nyanza. The court moved for
    centuries and settled there only under King Musinga (p249).
-2. Frame 3 spells the king "Kigeli". The book mostly writes "Kigeri". Both
-   forms are in use, so the owner should choose one and keep it.
+2. Frame 3 spells the king "Kigeli", the book mostly "Kigeri". Both forms are
+   in use. Decided: keep "Kigeli".
 
 **Holds up as written:** frames 1, 2, 4, 5, 6 and 7, and chapter 6.
 
@@ -74,7 +77,7 @@ palace", "royal residence" or "ibwami" (at the king's court).
   court, the king and the queen mother ruled among advisers, poets and
   drummers."
 
-**Frame 3. Kigeri IV Rwabugiri and the expanded kingdom**
+**Frame 3. Kigeli IV Rwabugiri and the expanded kingdom**
 
 * Supported (p96). Reigned 1853 to 1895, last independent king (p162).
 * Any map should show the kingdom larger than Rwanda today, as history and not
