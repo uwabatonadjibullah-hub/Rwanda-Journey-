@@ -5,6 +5,15 @@ This checks the draft narration of the site (IwacuJourney,
 numbers are the printed ones. Every suggested line is a draft for the owner to
 approve or rewrite before recording.
 
+## Status
+
+* Applied to the site's draft narration on 26 December 2026: the new lines for
+  chapter 7 and for frame 2.
+* Frame 6 stays as written. The UN outreach programme on the genocide
+  (un.org/en/preventgenocide/rwanda) and the history published on kwibuka.rw
+  support its wording.
+* Still open for the owner: "Kigeli" or "Kigeri", and the optional lines below.
+
 ## Summary
 
 **Worth changing**
@@ -17,7 +26,7 @@ approve or rewrite before recording.
 **Holds up as written:** frames 1, 2, 4, 5, 6 and 7, and chapter 6.
 
 **Not in the book, so it needs another source:** the exact words "one hundred
-days", mountain gorillas, "land of a thousand hills", and the modern
+days" (now sourced, see Status), mountain gorillas, "land of a thousand hills", and the modern
 buildings. The word "ingoro" does not appear either; the book says "royal
 palace", "royal residence" or "ibwami" (at the king's court).
 
@@ -90,8 +99,7 @@ palace", "royal residence" or "ibwami" (at the king's court).
 * Title: correct. Keep it exactly.
 * "More than one million lives": supported (p503, p518).
 * "In one hundred days": the book says "between April and July 1994". The
-  hundred days is the usual phrase of remembrance, but confirm it with an
-  official source. Wording that rests on the book alone: "Between April and
+  hundred days is the usual phrase of remembrance, and the UN uses it too. Wording that rests on the book alone: "Between April and
   July, the 1994 Genocide against the Tutsi took more than one million lives."
 * Never use here or in any label: civil war, tribal, conflict, massacres,
   events, or "Rwandan genocide" (p508, p560 to 567).
